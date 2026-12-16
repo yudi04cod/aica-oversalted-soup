@@ -23,7 +23,7 @@ PLAN = """\
 1. Ladle 1 litre of broth into a jug and freeze it for later; top the pot back up with 1 litre of hot water. Taste.
 2. Stir in 300 g unsalted chopped potato and carrot, or a drained 400 g tin of unsalted beans or tomatoes; simmer 8 minutes.
 3. Add 1 tsp lemon juice or vinegar and 1 tbsp olive oil or butter; simmer 2 minutes and taste again.
-4. Still salty? Repeat step 1 with 500 ml, then serve over plain rice or with unsalted bread.
+4. Still salty? Repeat step 1 with 500 ml and simmer 3 minutes, then serve over plain rice or with unsalted bread.
 Why it works: dilution and unsalted bulk cut the salt in every spoonful, while acid and fat soften how salty it tastes."""
 
 MAX_CHARS = 780
